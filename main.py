@@ -4,9 +4,9 @@
 import os
 
 ENTRY = (
-    "Drain the noodles, sear them in a dry hot pan until the edges "
-    "crisp and crackle, then pour the broth back over for a bowl with "
-    "chew, crunch and steam."
+    "Drain noodles 30 seconds early, toast the tangle in a hissing pan "
+    "with the oil sachet, splash starchy water, toss until each strand "
+    "lacquers, then let the bottom crisp and crackle."
 )
 
 
