@@ -4,9 +4,9 @@
 import os
 
 ENTRY = (
-    "Drain noodles 30 seconds early, toast the tangle in a hissing pan "
-    "with the oil sachet, splash starchy water, toss until each strand "
-    "lacquers, then let the bottom crisp and crackle."
+    "Whisk a teaspoon of gelatin into hot noodle water, stir it into "
+    "foaming brown butter, then toss the noodles until every strand "
+    "turns nutty, glossy and lip-coating like tonkotsu."
 )
 
 
